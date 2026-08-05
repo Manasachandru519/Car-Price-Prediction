@@ -23,7 +23,7 @@ numeric = [col for col in X.columns if col not in categorical]
 
 preprocessor = ColumnTransformer(
     transformers=[
-        ("cat", OneHotEncoder(handle_unknown="ignore"), categorical),
+        ("car", OneHotEncoder(handle_unknown="ignore"), categorical),
         ("num", "passthrough", numeric)
     ]
 )
